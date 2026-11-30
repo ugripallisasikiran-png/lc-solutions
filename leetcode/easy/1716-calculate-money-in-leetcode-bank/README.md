@@ -51,24 +51,24 @@ Explanation: After the 20th day, the total is (1 + 2 + 3 + 4 + 5 + 6 + 7) + (2 
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 74.18%)  
-**Memory:** 41.7 MB (beats 58.76%)  
-**Submitted:** 2026-11-30T13:50:39.196Z  
+**Memory:** 41.7 MB (beats 45.89%)  
+**Submitted:** 2026-11-30T18:54:51.879Z  
 
 ```java
 class Solution {
     public int totalMoney(int n) {
-        int sum = 0;
+        int c = 0;
         int mon = 1;
         while(n > 0){
             int amount = mon;
-            for(int i=0;i<7&&n>0;i++){
-                sum += amount;
+            for(int i=0;i<7 && n>0;i++){
+                c += amount;
                 amount++;
                 n--;
             }
-            mon++;
+            mon += 1;
         }
-        return sum;
+        return c;
     }
 }
 ```
