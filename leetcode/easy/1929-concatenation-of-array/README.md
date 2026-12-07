@@ -47,8 +47,8 @@ Explanation: The array ans is formed as follows:
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 97.74%)  
-**Memory:** 47.1 MB (beats 12.01%)  
-**Submitted:** 2026-12-07T17:37:00.836Z  
+**Memory:** 46.6 MB (beats 61.38%)  
+**Submitted:** 2026-12-07T17:39:21.096Z  
 
 ```java
 class Solution {
