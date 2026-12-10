@@ -7,14 +7,12 @@ class Solution {
             char ch = s.charAt(i);
             hm.put(ch,hm.getOrDefault(ch,0)+1);
         }
-        HashSet<Character> hs = new HashSet<>();
+        int c=0;
         for(int i=0;i<n;i++){
             char ch = s.charAt(i);
-            hs.add(ch);
-        }
-        int c = 0;
-        for(char ch : hs){
-            c += ((ch-'0')*(hm.get(ch)));
+            int freq = hm.get(ch);
+            c += (ch-'0')*freq;
+            hm.put(ch,0);
         }
         return c;
     }
