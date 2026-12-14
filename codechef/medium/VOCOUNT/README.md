@@ -78,7 +78,7 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:07:22.264Z  
+**Submitted:** 2026-12-14T16:07:37.784Z  
 
 ```java
 import java.util.*;
