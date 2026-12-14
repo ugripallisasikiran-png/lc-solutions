@@ -77,7 +77,7 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:00:59.895Z  
+**Submitted:** 2026-12-14T16:03:19.828Z  
 
 ```java
 import java.util.*;
@@ -90,16 +90,17 @@ class Codechef
 	{
 		// your code goes here
 		Scanner sc = new Scanner(System.in);
-		int a = sc.nextInt();
-		int b = sc.nextInt();
-		int c = sc.nextInt();
-        
-        if((a+b+c) % 2 == 0){
-            System.out.println("YES");
-        }
-        else{
-            System.out.println("NO");
-        }
+	    int[] a = new int[3];
+	    for(int i=0;i<3;i++){
+	        a[i] = sc.nextInt();
+	    }
+	    Arrays.sort(a);
+	    if(a[0]+a[1] == a[2]){
+	        System.out.println("YES");
+	    }
+	    else{
+	        System.out.println("NO");
+	    }
 	}
 }
 
