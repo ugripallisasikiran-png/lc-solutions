@@ -9,7 +9,7 @@ class Codechef
 		// your code goes here
 		Scanner sc = new Scanner(System.in);
 		int n = sc.nextInt();
-		String s = sc.nextLine();
+		String s = sc.next();
 		int c = 0;
 		for(int i=0;i<s.length();i++){
 		    char ch = s.charAt(i);
