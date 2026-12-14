@@ -8,10 +8,10 @@ class Codechef
 	{
 		// your code goes here
 		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
 		String s = sc.nextLine();
-		int n = s.length();
 		int c = 0;
-		for(int i=0;i<n;i++){
+		for(int i=0;i<s.length();i++){
 		    char ch = s.charAt(i);
 		    if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
 		        c++;
