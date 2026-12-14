@@ -78,7 +78,7 @@ Every letter is a vowel, so the answer is  **$5$**.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:07:37.784Z  
+**Submitted:** 2026-12-14T16:11:24.894Z  
 
 ```java
 import java.util.*;
@@ -91,10 +91,10 @@ class Codechef
 	{
 		// your code goes here
 		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
 		String s = sc.nextLine();
-		int n = s.length();
 		int c = 0;
-		for(int i=0;i<n;i++){
+		for(int i=0;i<s.length();i++){
 		    char ch = s.charAt(i);
 		    if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u'){
 		        c++;
