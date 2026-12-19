@@ -1,6 +1,6 @@
 class Solution {
     public int numberOfPairs(int[] nums1, int[] nums2, int k) {
-        for(int i = 0;i<nums2.length;i++){
+        for(int i=0;i<nums2.length;i++){
             nums2[i] = k*nums2[i];
         }
         int c = 0;
