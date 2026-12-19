@@ -46,13 +46,13 @@ The 2 good pairs are `(3, 0)` and `(3, 1)`.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 100.00%)  
-**Memory:** 43.9 MB (beats 89.26%)  
-**Submitted:** 2026-12-19T01:32:31.979Z  
+**Memory:** 44 MB (beats 79.75%)  
+**Submitted:** 2026-12-19T01:50:16.663Z  
 
 ```java
 class Solution {
     public int numberOfPairs(int[] nums1, int[] nums2, int k) {
-        for(int i = 0;i<nums2.length;i++){
+        for(int i=0;i<nums2.length;i++){
             nums2[i] = k*nums2[i];
         }
         int c = 0;
