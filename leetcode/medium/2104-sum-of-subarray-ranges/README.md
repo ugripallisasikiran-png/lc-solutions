@@ -68,15 +68,15 @@ Explanation: The sum of all subarray ranges of nums is 59.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-20T13:17:49.501Z  
+**Runtime:** 17 ms (beats 70.95%)  
+**Memory:** 45.9 MB (beats 59.71%)  
+**Submitted:** 2026-12-20T13:17:54.047Z  
 
 ```java
 class Solution {
     public long subArrayRanges(int[] nums) {
         int n = nums.length;
-        int s = 0;
+        long s = 0;
         for(int i=0;i<n;i++){
             int max = nums[i];
             int min = nums[i];
