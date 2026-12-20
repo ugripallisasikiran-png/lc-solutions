@@ -1,7 +1,7 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
         int n = nums.length;
-        int s = 0;
+        long s = 0;
         for(int i=0;i<n;i++){
             int max = nums[i];
             int min = nums[i];
