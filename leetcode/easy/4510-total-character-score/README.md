@@ -74,22 +74,22 @@ Therefore, the total score is `2 + 1 + 1 = 4`.
 **Language:** Java  
 **Runtime:** 4 ms  
 **Memory:** 46.1 MB (beats 100.00%)  
-**Submitted:** 2026-12-20T03:50:24.368Z  
+**Submitted:** 2026-12-20T03:54:55.823Z  
 
 ```java
 class Solution {
-    public int calculateScore(String s, String ch, int[] l) {
+    public int calculateScore(String word, String chars, int[] limits) {
+        int n = chars.length();
         HashMap<Character,Integer> hm = new HashMap<>();
-        int n = ch.length();
-        for(int i=0;i<s.length();i++){
-            char c = s.charAt(i);
-            hm.put(c,hm.getOrDefault(c,0)+1);
+        for(int i=0;i<word.length();i++){
+            char ch = word.charAt(i);
+            hm.put(ch,hm.getOrDefault(ch,0)+1);
         }
         int sum = 0;
         for(int i=0;i<n;i++){
-            char c = ch.charAt(i);
-            int freq = hm.getOrDefault(c,0);
-            sum += Math.min(freq,l[i]);
+            char ch = chars.charAt(i);
+            int freq = hm.getOrDefault(ch,0);
+            sum += Math.min(freq,limits[i]);
         }
         return sum;
     }
