@@ -60,9 +60,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 43.93%)  
+**Runtime:** 6 ms (beats 17.34%)  
 **Memory:** 43.5 MB (beats 64.74%)  
-**Submitted:** 2026-12-22T12:59:41.361Z  
+**Submitted:** 2026-12-22T13:05:55.615Z  
 
 ```java
 class Solution {
