@@ -38,16 +38,16 @@ Output: "255[.]100[.]50[.]0"
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.4 MB (beats 41.32%)  
-**Submitted:** 2026-12-23T02:05:47.904Z  
+**Memory:** 42.6 MB (beats 12.16%)  
+**Submitted:** 2026-12-23T02:12:57.854Z  
 
 ```java
 class Solution {
-    public String defangIPaddr(String a) {
-        int n = a.length();
+    public String defangIPaddr(String address) {
+        int n = address.length();
         StringBuilder str = new StringBuilder();
         for(int i=0;i<n;i++){
-            char  ch = a.charAt(i);
+            char ch  = address.charAt(i);
             if(ch == '.'){
                 str.append("[.]");
             }
