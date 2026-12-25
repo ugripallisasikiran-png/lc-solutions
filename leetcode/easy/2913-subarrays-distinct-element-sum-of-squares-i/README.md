@@ -57,8 +57,8 @@ The sum of the squares of the distinct counts in all subarrays is equal to 12 + 
 
 **Language:** Java  
 **Runtime:** 9 ms (beats 73.03%)  
-**Memory:** 46.5 MB (beats 22.45%)  
-**Submitted:** 2026-12-25T02:40:48.668Z  
+**Memory:** 46.8 MB (beats 10.05%)  
+**Submitted:** 2026-12-25T02:47:09.588Z  
 
 ```java
 class Solution {
@@ -75,8 +75,7 @@ class Solution {
             for(int j=i;j<n;j++){
                 hs.add(a[j]);
                 int cnt = hs.size();
-
-            s += (cnt*cnt);
+                s += (cnt * cnt);
             }
         }
         return s;
