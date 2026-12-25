@@ -12,8 +12,7 @@ class Solution {
             for(int j=i;j<n;j++){
                 hs.add(a[j]);
                 int cnt = hs.size();
-
-            s += (cnt*cnt);
+                s += (cnt * cnt);
             }
         }
         return s;
