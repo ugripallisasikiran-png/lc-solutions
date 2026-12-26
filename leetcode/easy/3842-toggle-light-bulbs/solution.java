@@ -13,6 +13,7 @@ class Solution {
         for(int i : hs){
             li.add(i);
         }
+        Collections.sort(li);
         return li;
     }
 }
