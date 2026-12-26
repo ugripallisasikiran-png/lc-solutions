@@ -53,9 +53,9 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.2 MB  
-**Submitted:** 2026-12-26T12:36:55.860Z  
+**Runtime:** 8 ms (beats 40.12%)  
+**Memory:** 46.5 MB (beats 10.91%)  
+**Submitted:** 2026-12-26T12:37:00.290Z  
 
 ```java
 class Solution {
@@ -73,6 +73,7 @@ class Solution {
         for(int i : hs){
             li.add(i);
         }
+        Collections.sort(li);
         return li;
     }
 }
