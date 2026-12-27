@@ -57,8 +57,8 @@ Java
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 100.00%)  
-**Memory:** 42 MB (beats 100.00%)  
-**Submitted:** 2026-12-27T03:15:57.915Z  
+**Memory:** 42.2 MB (beats 100.00%)  
+**Submitted:** 2026-12-27T03:19:58.985Z  
 
 ```java
 class Solution {
@@ -75,7 +75,7 @@ class Solution {
                 if(t < slowRate){
                     break;
                 }
-                x =x+1;
+                x = x+1;
                 t -= slowRate;
             }
         }
