@@ -12,7 +12,7 @@ class Solution {
                 if(t < slowRate){
                     break;
                 }
-                x =x+1;
+                x = x+1;
                 t -= slowRate;
             }
         }
