@@ -57,20 +57,26 @@ Java
 
 **Language:** Java  
 **Runtime:** 0 ms  
-**Memory:** 41.5 MB  
-**Submitted:** 2026-12-27T03:09:36.308Z  
+**Memory:** 41.4 MB  
+**Submitted:** 2026-12-27T03:19:53.163Z  
 
 ```java
 class Solution {
     public int maxLevel(int x, int fastRate, int slowRate, int t) {
-        while((x <= 100 && t >= fastRate) && t >= slowRate){
+        while(x < 100){
             if(x < 70){
+                if(t < fastRate){
+                    break;
+                }
                 x = x+1;
                 t -= fastRate;
             }
             else{
+                if(t < slowRate){
+                    break;
+                }
                 x = x+1;
-                t = t-slowRate;
+                t -= fastRate;
             }
         }
         return x;
