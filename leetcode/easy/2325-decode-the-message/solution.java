@@ -12,7 +12,7 @@ class Solution {
             }
         }
         char[] ans = new char[n];
-        for(int i=0;i<n;i++){
+        for(int i =0;i<s.length();i++){
             ans[i] = hm.get(s.charAt(i));
         }
         return new String(ans);
