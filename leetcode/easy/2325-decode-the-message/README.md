@@ -52,8 +52,8 @@ It is obtained by taking the first appearance of each letter in "eljuxhpwnyrdgtq
 
 **Language:** Java  
 **Runtime:** 6 ms (beats 70.60%)  
-**Memory:** 42.7 MB (beats 96.75%)  
-**Submitted:** 2026-12-28T16:09:45.463Z  
+**Memory:** 43.3 MB (beats 71.62%)  
+**Submitted:** 2026-12-28T16:17:03.690Z  
 
 ```java
 class Solution {
@@ -70,7 +70,7 @@ class Solution {
             }
         }
         char[] ans = new char[n];
-        for(int i=0;i<n;i++){
+        for(int i =0;i<s.length();i++){
             ans[i] = hm.get(s.charAt(i));
         }
         return new String(ans);
