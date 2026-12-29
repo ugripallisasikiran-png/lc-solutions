@@ -63,25 +63,25 @@ Right sum = nums[1] + nums[2] = 1 + -1 = 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 316 ms (beats 7.07%)  
-**Memory:** 47 MB (beats 22.11%)  
-**Submitted:** 2026-12-29T01:44:56.447Z  
+**Runtime:** 1 ms (beats 100.00%)  
+**Memory:** 46.5 MB (beats 94.14%)  
+**Submitted:** 2026-12-29T01:47:19.753Z  
 
 ```java
 class Solution {
     public int pivotIndex(int[] nums) {
         int n = nums.length;
+        int sum = 0;
+        int ls= 0;
+        for(int i : nums){
+            sum += i;
+        }
         for(int i=0;i<n;i++){
-            int ls = 0,rs =0;
-            for(int j=0;j<i;j++){
-                ls += nums[j];
-            }
-            for(int k=i+1;k<n;k++){
-                rs += nums[k];
-            }
+            int rs = sum-ls-nums[i];
             if(ls == rs){
                 return i;
             }
+            ls += nums[i];
         }
         return -1;
     }
