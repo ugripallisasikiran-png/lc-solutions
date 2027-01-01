@@ -13,7 +13,7 @@ class Solution {
                 return false;
             }
             hm.put(ch,ch1);
-            hm.put(ch1,ch);
+            hm1.put(ch1,ch);
         }
         return true;
     }
