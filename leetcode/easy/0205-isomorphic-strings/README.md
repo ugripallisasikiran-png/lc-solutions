@@ -54,9 +54,9 @@ The strings `s` and `t` can not be made identical as `'1'` needs to be mapped to
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2027-01-01T15:57:01.829Z  
+**Runtime:** 24 ms (beats 22.01%)  
+**Memory:** 43.7 MB (beats 11.03%)  
+**Submitted:** 2027-01-01T15:57:08.154Z  
 
 ```java
 class Solution {
@@ -74,7 +74,7 @@ class Solution {
                 return false;
             }
             hm.put(ch,ch1);
-            hm.put(ch1,ch);
+            hm1.put(ch1,ch);
         }
         return true;
     }
